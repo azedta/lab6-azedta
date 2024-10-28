@@ -1,4 +1,4 @@
-package seg3102.calculatorapplicationapi.controller
+package seg3102.calculator-application-api.controller
 
 import org.springframework.web.bind.annotation.GetMapping
 import org.springframework.web.bind.annotation.PathVariable
